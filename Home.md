@@ -12,7 +12,7 @@ Arduino sketch의 Library Manager에서 VitconMQTT를 검색하여 설치 하거
 
 git 커맨드 명령어를 사용하고자 한다면
 
-    git clone https://github.com/vitcon-iot/VitconIOT.git
+    git clone https://github.com/vitcon-iot/VitconMQTT.git
 
 로 VitconIOT 저장소 전체를 불러올 수 있다.
 
