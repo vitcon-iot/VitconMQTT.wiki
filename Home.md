@@ -16,7 +16,7 @@ git 커맨드 명령어를 사용하고자 한다면
 
 로 VitconIOT 저장소 전체를 불러올 수 있다.
 
-만일 Arduino sketch가 실행되어 있는 상태에서 라이브러리를 설치하였다면 Arduino sketch를 재시작하거나 Library Manager를 한번 실행 하여야 정상적으로 사용할 수 있다.
+만일 Arduino sketch가 실행되어 있는 상태에서 라이브러리를 폴더에 직접 추가하였다면 Arduino sketch를 재시작하거나 Library Manager를 한번 실행 하여야 정상적으로 사용할 수 있다.
 
 ## Modules
 VitconIOT는 두 가지의 모듈로 구성된다.
